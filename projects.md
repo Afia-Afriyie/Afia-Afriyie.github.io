@@ -7,7 +7,12 @@ Click any project below to view full details.
 
 ## 📌 Project List
 
-- [First Project](projects/project1.md)
+- [Basic Network Configuration](projects/basicNetworkConfig.md)
+
+
+
+
+
 
 
 ---
